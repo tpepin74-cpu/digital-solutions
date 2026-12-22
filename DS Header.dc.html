@@ -53,6 +53,24 @@ html[data-ds-app] section[data-screen-label="04 Besoins"] li a > span:first-chil
 html[data-ds-app] section[data-screen-label="04 Besoins"] li a > span:first-child > span:last-child{font-size:.8125rem!important;width:100%}
 html[data-ds-app] section[data-screen-label="04 Besoins"] li a > span:last-child{width:auto!important;height:auto!important;border:0!important;color:#9AA8AE;font-size:1.125rem!important}
 html[data-ds-app] section[data-screen-label="04 Équipe d'agents"] > div:first-child > div:first-child{flex:1 1 100%!important;min-width:0;max-width:100%!important}
+html[data-ds-app] section[data-screen-label="DEV 02 Prestations"] > ul{gap:36px!important}
+html[data-ds-app] section[data-screen-label="DEV 02 Prestations"] > ul > li{gap:12px!important}
+html[data-ds-app] section[data-screen-label="DEV 04 Modalités"] > div{gap:28px!important}
+html[data-ds-app] section[data-screen-label="DEV 04 Modalités"] > div > div{flex-basis:100%!important}
+html[data-ds-app] section[data-screen-label="DEV 04 Modalités"] > div > div:first-child{aspect-ratio:3/2!important}
+html[data-ds-app] section[data-screen-label="DEV 01 Hero"] nav{display:none!important}
+html[data-ds-app] section[data-screen-label="INT 02 Prestations"] > ul{gap:36px!important}
+html[data-ds-app] section[data-screen-label="INT 02 Prestations"] > ul > li{gap:12px!important}
+html[data-ds-app] section[data-screen-label="INT 04 Modalités"] > div{gap:28px!important}
+html[data-ds-app] section[data-screen-label="INT 04 Modalités"] > div > div{flex-basis:100%!important}
+html[data-ds-app] section[data-screen-label="INT 04 Modalités"] > div > div:first-child{aspect-ratio:3/2!important}
+html[data-ds-app] section[data-screen-label="INT 01 Hero"] nav{display:none!important}
+html[data-ds-app] section[data-screen-label="CNS 02 Prestations"] > ul{gap:36px!important}
+html[data-ds-app] section[data-screen-label="CNS 02 Prestations"] > ul > li{gap:12px!important}
+html[data-ds-app] section[data-screen-label="CNS 04 Modalités"] > div{gap:28px!important}
+html[data-ds-app] section[data-screen-label="CNS 04 Modalités"] > div > div{flex-basis:100%!important}
+html[data-ds-app] section[data-screen-label="CNS 04 Modalités"] > div > div:first-child{aspect-ratio:3/2!important}
+html[data-ds-app] section[data-screen-label="CNS 01 Hero"] nav{display:none!important}
 html[data-ds-app] section[data-screen-label="03 Métiers"] ul{display:flex!important;gap:10px!important;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 -18px!important;padding:0 18px!important;scroll-padding:0 18px}
 html[data-ds-app] section[data-screen-label="03 Métiers"] ul > li{flex:0 0 78%;scroll-snap-align:start}
 html[data-ds-app] section[data-screen-label="03 Métiers"] ul a{aspect-ratio:auto!important;height:360px}
@@ -212,6 +230,7 @@ html[data-ds-app] section[data-screen-label="IA 06 FAQ"] summary{font-size:1rem!
             <a data-line="" href="{{ m.href }}" aria-current="{{ m.cur }}" onMouseEnter="{{ m.hover }}" onFocus="{{ m.hover }}" style="display:flex;align-items:baseline;gap:clamp(14px,2vw,28px);padding:clamp(10px,1.1vw,16px) 0;color:{{ m.color }};text-decoration:none;font-weight:700;font-size:clamp(1.75rem,3.8vw,3.4rem);line-height:1.12;letter-spacing:-.025em;transition:color .25s,padding .5s cubic-bezier(.16,1,.3,1)" style-hover="color:#1C7E9A;padding-left:12px">
               <span style="font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:.8125rem;letter-spacing:.04em;color:#1C7E9A;min-width:2.4em">{{ m.idx }}</span>{{ m.label }}
             </a>
+            <sc-if value="{{ m.hasSubs }}" hint-placeholder-val="{{ false }}"><span style="display:flex;flex-wrap:wrap;gap:4px 28px;padding:0 0 14px clamp(3.2rem,4.4vw,4.2rem);font-size:1.0625rem"><sc-for list="{{ m.subs }}" as="u" hint-placeholder-count="0"><a href="{{ u.href }}" style="padding:6px 0;color:#0E1316;font-weight:600;text-decoration:none" style-hover="color:#1C7E9A">{{ u.label }}</a></sc-for></span></sc-if>
           </li>
         </sc-for>
       </ol>
@@ -262,6 +281,7 @@ const IMG = {
   team: 'https://unsplash.com/photos/UikYLDQj9_I/download?w=1000',
   lenzer: 'https://unsplash.com/photos/2ltzMVdpeO0/download?w=1000'
 };
+const SUBS = [{ label: 'Développement logiciel', href: 'Developpement.dc.html' }, { label: 'Intégration & innovation', href: 'Integration.dc.html' }, { label: 'Consulting & outsourcing', href: 'Consulting.dc.html' }];
 const MENU = [
   ['accueil', 'Accueil', 'Accueil.dc.html', 'assets/photos/MENU/MENU-ACC-01.webp', 'IA & IT conçues et hébergées en Suisse'],
   ['ia', 'Intelligence artificielle', 'Intelligence%20Artificielle.dc.html', 'assets/photos/MENU/MENU-IA-01.webp', 'Agents IA, RAG, MCP, modèles souverains'],
@@ -368,7 +388,7 @@ class Component extends DCLogic {
       openMenu: this.openMenu, closeMenu: this.closeMenu, trap: this.trap,
       nav: NAV_KEYS.map((k) => { const m = MENU.find((x) => x[0] === k); return { label: m[1], href: m[2], cur: k === cur ? 'page' : 'false', line: k === cur ? '#269CBD' : 'transparent' }; }),
       menu: MENU.map((m, i) => ({
-        idx: '0' + (i + 1), label: m[1], href: m[2], cur: m[0] === cur ? 'page' : 'false',
+        subs: m[0] === 'expertises' ? SUBS : [], hasSubs: m[0] === 'expertises', idx: '0' + (i + 1), label: m[1], href: m[2], cur: m[0] === cur ? 'page' : 'false',
         color: m[0] === cur ? '#1C7E9A' : '#0E1316',
         hover: () => this.setState({ hover: i })
       })),
