@@ -38,13 +38,13 @@ html[data-ds-app] section[data-screen-label="02 Preuves"] li img{width:32px!impo
 html[data-ds-app] section[data-screen-label="02 Preuves"] li span span:first-child{font-size:1rem!important}
 html[data-ds-app] section[data-screen-label="02 Preuves"] li span{font-size:.8125rem}
 html[data-ds-app] div:has(> ul[aria-label="Exemples d'agents"]){display:none!important}
-html[data-ds-app] section[data-screen-label="03 Équipe d'agents"] p:has(+ div[aria-label="Choisir une situation"]){border:0!important;padding:0!important;margin:0!important;font-size:.9375rem!important}
+html[data-ds-app] section[data-screen-label="04 Équipe d'agents"] p:has(+ div[aria-label="Choisir une situation"]){border:0!important;padding:0!important;margin:0!important;font-size:.9375rem!important}
 html[data-ds-app] div[aria-label="Choisir une situation"]{flex-direction:row!important;gap:8px;overflow-x:auto;scrollbar-width:none;border:0!important;margin:0 -18px;padding:0 18px 2px}
 html[data-ds-app] div[aria-label="Choisir une situation"] button{flex:none;min-height:40px!important;padding:0 14px!important;border:1px solid #DCE4E7!important;border-radius:999px;font-size:.875rem!important;white-space:nowrap}
 html[data-ds-app] div[aria-label="Choisir une situation"] button[aria-pressed="true"]{background:#0E1316!important;border-color:#0E1316!important;color:#FFFFFF!important}
 html[data-ds-app] div[aria-label="Choisir une situation"] button > span:first-child,html[data-ds-app] div[aria-label="Choisir une situation"] button > span:last-child{display:none}
 
-html[data-ds-app] section[data-screen-label="03 Équipe d'agents"] > div:last-child > p{font-size:1.0625rem!important}
+html[data-ds-app] section[data-screen-label="04 Équipe d'agents"] > div:last-child > p{font-size:1.0625rem!important}
 html[data-ds-app] section[data-screen-label="04 Besoins"] ul{border:0!important;border-radius:22px;background:#F2F5F6;overflow:hidden}
 html[data-ds-app] section[data-screen-label="04 Besoins"] li{border-bottom:1px solid #DEE5E8!important}
 html[data-ds-app] section[data-screen-label="04 Besoins"] li:last-child{border-bottom:0!important}
@@ -52,16 +52,23 @@ html[data-ds-app] section[data-screen-label="04 Besoins"] li a{padding:14px 16px
 html[data-ds-app] section[data-screen-label="04 Besoins"] li a > span:first-child > span:first-child{font-size:1.0625rem!important}
 html[data-ds-app] section[data-screen-label="04 Besoins"] li a > span:first-child > span:last-child{font-size:.8125rem!important;width:100%}
 html[data-ds-app] section[data-screen-label="04 Besoins"] li a > span:last-child{width:auto!important;height:auto!important;border:0!important;color:#9AA8AE;font-size:1.125rem!important}
-html[data-ds-app] section[data-screen-label="05 Cas d'usage"] div[aria-label="Faire défiler les cas d'usage"]{display:none!important}
-html[data-ds-app] section[data-screen-label="05 Cas d'usage"] ul > li{flex-basis:78%!important}
-html[data-ds-app] section[data-screen-label="05 Cas d'usage"] ul a{aspect-ratio:auto!important;height:300px}
-html[data-ds-app] section[data-screen-label="06 La Maison"]{min-height:0!important}
-html[data-ds-app] section[data-screen-label="06 La Maison"] > div:last-child{padding-top:200px!important;gap:24px!important}
-html[data-ds-app] section[data-screen-label="06 La Maison"] ul{grid-template-columns:1fr 1fr!important;gap:14px!important;padding-top:18px!important}
-html[data-ds-app] section[data-screen-label="06 La Maison"] ul li > span{font-size:.8125rem!important;line-height:1.4!important}
-html[data-ds-app] section[data-screen-label="06 La Maison"] ul li strong{font-size:1rem!important}
-html[data-ds-app] section[data-screen-label="06 La Maison"] ul li:last-child{grid-column:1 / -1}
-html[data-ds-app] section[data-screen-label="06 La Maison"] > div:last-child > div:first-child > p{font-size:1rem!important}
+html[data-ds-app] section[data-screen-label="04 Équipe d'agents"] > div:first-child > div:first-child{flex:1 1 100%!important;min-width:0;max-width:100%!important}
+html[data-ds-app] section[data-screen-label="03 Métiers"] ul{display:flex!important;gap:10px!important;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 -18px!important;padding:0 18px!important;scroll-padding:0 18px}
+html[data-ds-app] section[data-screen-label="03 Métiers"] ul > li{flex:0 0 78%;scroll-snap-align:start}
+html[data-ds-app] section[data-screen-label="03 Métiers"] ul a{aspect-ratio:auto!important;height:360px}
+html[data-ds-app] section[data-screen-label="05 Savoir-faire"] article{gap:18px!important}
+html[data-ds-app] section[data-screen-label="05 Savoir-faire"] article > div{flex-basis:100%!important}
+html[data-ds-app] section[data-screen-label="05 Savoir-faire"] p{font-size:1rem!important}
+html[data-ds-app] section[data-screen-label="06 Cas d'usage"] div[aria-label="Faire défiler les cas d'usage"]{display:none!important}
+html[data-ds-app] section[data-screen-label="06 Cas d'usage"] ul > li{flex-basis:78%!important}
+html[data-ds-app] section[data-screen-label="06 Cas d'usage"] ul a{aspect-ratio:auto!important;height:300px}
+html[data-ds-app] section[data-screen-label="07 La Maison"]{min-height:0!important}
+html[data-ds-app] section[data-screen-label="07 La Maison"] > div:last-child{padding-top:200px!important;gap:24px!important}
+html[data-ds-app] section[data-screen-label="07 La Maison"] ul{grid-template-columns:1fr 1fr!important;gap:14px!important;padding-top:18px!important}
+html[data-ds-app] section[data-screen-label="07 La Maison"] ul li > span{font-size:.8125rem!important;line-height:1.4!important}
+html[data-ds-app] section[data-screen-label="07 La Maison"] ul li strong{font-size:1rem!important}
+html[data-ds-app] section[data-screen-label="07 La Maison"] ul li:last-child{grid-column:1 / -1}
+html[data-ds-app] section[data-screen-label="07 La Maison"] > div:last-child > div:first-child > p{font-size:1rem!important}
 html[data-ds-app] div[style*="64px + var(--ds-tab"]{display:none!important}
 html[data-ds-app] div:has(> [aria-label^="Graphe de l'équipe"]){margin:0 -10px;border-radius:22px!important;box-shadow:none!important}
 html[data-ds-app] div:has(> [aria-label^="Graphe de l'équipe"]) > div:first-child{padding:10px 12px!important;font-size:.75rem!important;flex-wrap:nowrap!important}
@@ -74,10 +81,10 @@ html[data-ds-app] [aria-label^="Graphe de l'équipe"] [data-node] > div > span:l
 html[data-ds-app] div:has(> [aria-label^="Graphe de l'équipe"]) > div:last-child{padding:14px 14px 16px!important;gap:10px!important}
 html[data-ds-app] div:has(> [aria-label^="Graphe de l'équipe"]) > div:last-child p{font-size:.9375rem!important}
 html[data-ds-app] div:has(> [aria-label^="Graphe de l'équipe"]) ul[aria-label="Déjà fait"]{display:none!important}
-html[data-ds-app] section[data-screen-label="03 Équipe d'agents"] > div:first-child > div:first-child > p:nth-of-type(1){display:none}
-html[data-ds-app] section[data-screen-label="03 Équipe d'agents"] > div:last-child{display:none!important}
-html[data-ds-app] section[data-screen-label="06 La Maison"] ul{display:none!important}
-html[data-ds-app] section[data-screen-label="06 La Maison"] > div:last-child > div:first-child > p{display:none}
+html[data-ds-app] section[data-screen-label="04 Équipe d'agents"] > div:first-child > div:first-child > p:nth-of-type(1){display:none}
+html[data-ds-app] section[data-screen-label="04 Équipe d'agents"] > div:last-child{display:none!important}
+html[data-ds-app] section[data-screen-label="07 La Maison"] ul{display:none!important}
+html[data-ds-app] section[data-screen-label="07 La Maison"] > div:last-child > div:first-child > p{display:none}
 html[data-ds-app] section[data-screen-label="IA 01 Hero"] nav[aria-label="Fil d'Ariane"],html[data-ds-app] section[data-screen-label="IA 01 Hero"] a[href="#demo"]{display:none!important}
 html[data-ds-app] section[data-screen-label="IA 01 Hero"]{min-height:min(66svh,560px)!important}
 html[data-ds-app] section[data-screen-label="IA 01 Hero"] h1{font-size:clamp(2rem,9.6vw,2.6rem)!important}
@@ -333,8 +340,8 @@ class Component extends DCLogic {
     const { open, hover, eco, size, spacing, w } = this.state;
     const wide = w >= 1100;
     const mobile = this.isMobile(), sh = !!this.state.sheet;
-    const TABS = [['accueil', 'Accueil', 'Accueil.dc.html', 'M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z'], ['ia', 'IA', 'Intelligence%20Artificielle.dc.html', 'M6 8h12a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2zM12 4v4M9.5 13.5h.01M14.5 13.5h.01'], ['usages', 'Cas', 'Usages.dc.html', 'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z'], ['maison', 'Maison', 'Maison.dc.html', 'M2 20 9 8l4 6 3-4 6 10z'], ['plus', 'Plus', '#plus', 'M5 12h.01M12 12h.01M19 12h.01']];
-    const MORE = ['expertises', 'sustainability', 'carrieres', 'contact'];
+    const TABS = [['accueil', 'Accueil', 'Accueil.dc.html', 'M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z'], ['ia', 'IA', 'Intelligence%20Artificielle.dc.html', 'M6 8h12a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2zM12 4v4M9.5 13.5h.01M14.5 13.5h.01'], ['expertises', 'Expertises', 'Expertises.dc.html', 'M8 7l-5 5 5 5M16 7l5 5-5 5'], ['usages', 'Cas', 'Usages.dc.html', 'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z'], ['plus', 'Plus', '#plus', 'M5 12h.01M12 12h.01M19 12h.01']];
+    const MORE = ['maison', 'sustainability', 'carrieres', 'contact'];
     const tabKey = TABS.some((t) => t[0] === cur) ? cur : 'plus';
     const mobileVals = {
       mobile, desktop: !mobile, book: 'https://bookings.cloud.microsoft/book/DigitalSolutionsSAAgendadeThibaultPEPIN@digital-solutions.io/?ismsaljsauthenabled',
